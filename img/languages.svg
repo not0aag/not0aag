@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="352" viewBox="0 0 900 352" role="img" aria-labelledby="t d">
+<title id="t">What my public repositories are written in</title>
+<desc id="d">Python 41%, TypeScript 18%, Rust 18%, Kotlin 8%, Swift 7%, JavaScript 6%, 6 others 3%</desc>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}.h{font-size:20px;font-weight:600;fill:#e6edf3}.s{font-size:13px;fill:#8b949e}.l{font-size:15px;fill:#e6edf3}.v{font-size:14px;fill:#8b949e}</style>
+<rect x="0.5" y="0.5" width="899" height="351" rx="10" fill="#0d1117" stroke="#30363d"/>
+<text class="h" x="28" y="42">What my public repos are written in</text>
+<text class="s" x="28" y="66">39 repositories, by size of code. Notebooks, markup and styles not counted.</text>
+<text class="l" x="158" y="109" text-anchor="end">Python</text>
+<rect x="170" y="96" width="500.0" height="18" rx="4" fill="#3f8ae0"/>
+<text class="v" x="680.0" y="110">41% · 10 repos</text>
+<text class="l" x="158" y="143" text-anchor="end">TypeScript</text>
+<rect x="170" y="130" width="216.5" height="18" rx="4" fill="#3f8ae0"/>
+<text class="v" x="396.5" y="144">18% · 7 repos</text>
+<text class="l" x="158" y="177" text-anchor="end">Rust</text>
+<rect x="170" y="164" width="213.9" height="18" rx="4" fill="#3f8ae0"/>
+<text class="v" x="393.9" y="178">18% · 6 repos</text>
+<text class="l" x="158" y="211" text-anchor="end">Kotlin</text>
+<rect x="170" y="198" width="97.4" height="18" rx="4" fill="#3f8ae0"/>
+<text class="v" x="277.4" y="212">8% · 2 repos</text>
+<text class="l" x="158" y="245" text-anchor="end">Swift</text>
+<rect x="170" y="232" width="82.6" height="18" rx="4" fill="#3f8ae0"/>
+<text class="v" x="262.6" y="246">7% · 2 repos</text>
+<text class="l" x="158" y="279" text-anchor="end">JavaScript</text>
+<rect x="170" y="266" width="73.8" height="18" rx="4" fill="#3f8ae0"/>
+<text class="v" x="253.8" y="280">6% · 19 repos</text>
+<text class="l" x="158" y="313" text-anchor="end">6 others</text>
+<rect x="170" y="300" width="30.5" height="18" rx="4" fill="#6e7681"/>
+<text class="v" x="210.5" y="314">3%</text>
+</svg>
