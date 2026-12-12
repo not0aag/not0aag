@@ -3,8 +3,8 @@
 I'm a developer in Toronto, and Rust is what I like working in most. I go after problems where the
 answer can be checked against something independent: an eclipse path against NASA's table, a disk
 scan against `du`, a distributed system against the bug I planted in it. Not everything is Rust,
-though. There's a PyTorch image recommender and a TypeScript map app in here too. The Rust projects
-are tested in CI on Linux, macOS and Windows.
+though. There's a PyTorch image recommender, a TypeScript map app and a Kotlin Android app in here
+too. The Rust projects are tested in CI on Linux, macOS and Windows.
 
 <a href="https://github.com/not0aag/umbra"><img src="https://raw.githubusercontent.com/not0aag/umbra/main/docs/img/banner.png" alt="umbra: solar eclipses from NASA's raw ephemeris, with paths that match NASA's own" width="100%"></a>
 
@@ -27,6 +27,13 @@ benches. Map tiles are built inside PostGIS and served by an edge function, so t
 downloads benches as rows. A bench's verification state can only change inside Postgres functions
 that check a table of allowed moves, and every access rule has a test for both its allow and deny
 case.
+
+<a href="https://github.com/not0aag/GOSpot"><img src="img/gospot.png" alt="GOSpot: live parking for GO Transit commuters, counted by the people who park there" width="100%"></a>
+
+[GOSpot](https://github.com/not0aag/GOSpot) (Kotlin, Jetpack Compose, Firebase) shows how full each
+GO station's parking lot is on the Lakeshore West line. Every check-in updates a shared count in a
+Firestore transaction, and geofences around the stations can check you in and out on their own. I
+built it with two classmates for our Advanced Android course.
 
 <a href="https://github.com/not0aag/everything-is-fine"><img src="https://raw.githubusercontent.com/not0aag/everything-is-fine/main/docs/img/banner.png" alt="everything is fine: a Raft cluster on a fake clock, broken on purpose, with every failure replayable from one number" width="100%"></a>
 
