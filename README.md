@@ -1,9 +1,10 @@
-## Alen George
+## Hey, I'm Alen
 
-Software engineer in Toronto. I like problems where the answer can be checked against something
-independent: an eclipse path against NASA's table, a disk scan against `du`, a distributed system
-against the bug I planted in it. The six projects below are tested in CI on Linux, macOS and
-Windows, and every picture in them is drawn by the project's own code.
+I'm a developer in Toronto, and Rust is what I like working in most. I go after problems where the
+answer can be checked against something independent: an eclipse path against NASA's table, a disk
+scan against `du`, a distributed system against the bug I planted in it. Not everything is Rust,
+though. There's a PyTorch image recommender and a TypeScript map app in here too. The Rust projects
+are tested in CI on Linux, macOS and Windows.
 
 <a href="https://github.com/not0aag/umbra"><img src="https://raw.githubusercontent.com/not0aag/umbra/main/docs/img/banner.png" alt="umbra: solar eclipses from NASA's raw ephemeris, with paths that match NASA's own" width="100%"></a>
 
@@ -11,6 +12,21 @@ Windows, and every picture in them is drawn by the project's own code.
 own parser and predicts solar eclipses from them. Its path of totality for 2017 lands within
 0.13 km of NASA's table, it gives all 22 eclipses of 2021 to 2030 the right type, and it finds the
 32 eclipses of 2017 to 2030 in 75 ms.
+
+<a href="https://github.com/not0aag/VisualTaste"><img src="img/visualtaste.png" alt="VisualTaste: an image recommender that learns your taste from swipes, shown with a simulated user's first swipes and the same user's swipes after 1,000" width="100%"></a>
+
+[VisualTaste](https://github.com/not0aag/VisualTaste) (Python, PyTorch, React) is an image
+recommender that learns from swipes and can explain each pick. Seven recommenders are compared on
+simulated users with planted interests, 20 paired seeds per comparison, and the neural ranker that
+didn't beat logistic regression is reported as a negative result.
+
+<a href="https://github.com/not0aag/benchfinder"><img src="img/benchfinder.png" alt="BenchFinder: find a good place to sit" width="100%"></a>
+
+[BenchFinder](https://github.com/not0aag/benchfinder) (TypeScript, Expo, PostGIS) maps public
+benches. Map tiles are built inside PostGIS and served by an edge function, so the phone never
+downloads benches as rows. A bench's verification state can only change inside Postgres functions
+that check a table of allowed moves, and every access rule has a test for both its allow and deny
+case.
 
 <a href="https://github.com/not0aag/everything-is-fine"><img src="https://raw.githubusercontent.com/not0aag/everything-is-fine/main/docs/img/banner.png" alt="everything is fine: a Raft cluster on a fake clock, broken on purpose, with every failure replayable from one number" width="100%"></a>
 
@@ -44,16 +60,5 @@ design by tracing millions of rays from a Sun half a degree wide.
 and captioned copies in a photo folder by matching corners, the way panorama stitchers do, and
 says how each pair is related. It finds 85% of the copy pairs in its test set, where a perceptual
 hash finds 20%.
-
-### Earlier work
-
-[VisualTaste](https://github.com/not0aag/VisualTaste) (Python, PyTorch, React) is an image
-recommender that learns from swipes and can explain each pick. Seven recommenders are compared on
-simulated users with planted interests, 20 paired seeds per comparison, and the neural ranker that
-didn't beat logistic regression is reported as a negative result.
-
-[BenchFinder](https://github.com/not0aag/benchfinder) (TypeScript, PostGIS) maps public benches.
-Tiles are served straight from PostGIS, and OpenStreetMap data and community edits live in separate
-tables so the ODbL stays clean.
 
 [alengeorge.me](https://www.alengeorge.me)
