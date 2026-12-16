@@ -13,6 +13,10 @@ cluster. I also write Python, TypeScript, Kotlin and Go when a project needs the
 
 ### Simulators and solvers
 
+- [echo-lab](https://github.com/not0aag/echo-lab) works out how sound moves through a street, in Go
+  with no dependencies: every echo off a wall, the part that bends round a corner, and what the
+  air absorbs. All 63 echoes in a test room match a separate numpy model, and it can load real
+  buildings from OpenStreetMap.
 - [umbra](https://github.com/not0aag/umbra) predicts solar eclipses from NASA JPL's
   binary ephemeris, in Rust. Its 2017 path of totality lands within 0.13 km of NASA's table.
 - [everything-is-fine](https://github.com/not0aag/everything-is-fine) runs a Raft cluster in Rust
