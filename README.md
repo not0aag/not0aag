@@ -61,5 +61,3 @@ Rust, with the image crate for decoding and rayon.</td>
   map tiles built inside PostGIS. TypeScript and Expo on top of PostgreSQL.
 - I built [GOSpot](https://github.com/not0aag/GOSpot) with two classmates: an Android app with
   live parking counts for GO stations on Lakeshore West, in Kotlin with Jetpack Compose and Firebase.
-
-<sub>Every picture on this page is drawn by code in this repo, the sunset by <a href="scripts/draw.py">scripts/draw.py</a> and the plates by <a href="scripts/plates.py">scripts/plates.py</a>, in the palette and pixel font of my site. The echo paths on the first plate are worked out the way echo-lab does it, by mirroring the busker in each wall.</sub>
