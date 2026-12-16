@@ -1,0 +1,19 @@
+name: picture
+
+on:
+  push:
+    paths: [scripts/draw.py, img/sunset.png, fonts/**, .github/workflows/picture.yml]
+  pull_request:
+    paths: [scripts/draw.py, img/sunset.png, fonts/**, .github/workflows/picture.yml]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: python3 -m pip install --quiet numpy==2.5.3 pillow==13.0.0
+      - name: committed picture matches the script
+        run: python3 scripts/draw.py --check
