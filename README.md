@@ -9,7 +9,7 @@ Outside work I build simulators and small tools, mostly in Rust, and I check eac
 something it didn't produce, like NASA's eclipse tables, `du`, or bugs I planted in my own Raft
 cluster. I also write Python, TypeScript, Kotlin and Go when a project needs them.
 
-[alengeorge.me](https://www.alengeorge.me) · [LinkedIn](https://www.linkedin.com/in/alenaijugeorge)
+[alengeorge.me](https://www.alengeorge.me) · [LinkedIn](https://www.linkedin.com/in/alenaijugeorge) · [Try five of these in your browser](https://not0aag.github.io/try/)
 
 ### Simulators and solvers
 
@@ -18,16 +18,16 @@ cluster. I also write Python, TypeScript, Kotlin and Go when a project needs the
   air absorbs. All 63 echoes in a test room match a separate numpy model, and it can load real
   buildings from OpenStreetMap.
 - [umbra](https://github.com/not0aag/umbra) predicts solar eclipses from NASA JPL's
-  binary ephemeris, in Rust. Its 2017 path of totality lands within 0.13 km of NASA's table.
+  binary ephemeris, in Rust. Its 2017 path of totality lands within 0.13 km of NASA's table. [Try it](https://not0aag.github.io/try/umbra).
 - [everything-is-fine](https://github.com/not0aag/everything-is-fine) runs a Raft cluster in Rust
   on a fake clock, with bugs I can switch on. 10,000 clusters run in 3.9 s, and every failure replays
-  from one seed.
+  from one seed. [Try it](https://not0aag.github.io/try/everything-is-fine).
 - [missed-it](https://github.com/not0aag/missed-it) plans bus trips on a real
   timetable in Rust, then rides each plan 2,000 times through simulated delays to see which transfers
-  you actually make.
+  you actually make. [Try it](https://not0aag.github.io/try/missed-it).
 - [caustics](https://github.com/not0aag/caustics) designs a clear acrylic slab whose
   surface bends sunlight into a chosen picture, then traces millions of rays to check it
-  (SSIM 0.988).
+  (SSIM 0.988). [Try it](https://not0aag.github.io/try/caustics).
 
 ### Tools and apps
 
@@ -35,7 +35,7 @@ cluster. I also write Python, TypeScript, Kotlin and Go when a project needs the
   directory tree as content-defined chunks and shows which bytes are new, freed or moved. Scans a
   warm `/usr` at 3 GiB/s.
 - [deja-view](https://github.com/not0aag/deja-view) finds crops, screenshots and
-  captioned copies in a photo folder. 85% of copy pairs found, where a perceptual hash finds 20%.
+  captioned copies in a photo folder. 85% of copy pairs found, where a perceptual hash finds 20%. [Try it](https://not0aag.github.io/try/deja-view).
 - [VisualTaste](https://github.com/not0aag/VisualTaste) learns your taste in images from swipes
   and explains each pick. Python and PyTorch, with a React front end. Seven recommenders compared on simulated
   users.
